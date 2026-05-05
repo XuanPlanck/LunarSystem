@@ -1,0 +1,58 @@
+[
+  {
+    "model_type": "finetune",
+    "model_name": "llama3.2-1b-instruct",
+    "model_family": "llama3.2-1b-instruct",
+    "model_path": "models_finetune/pistol_sample1/llama3.2-1b-instruct",
+    "data_name": "pistol_sample1"
+  },
+  {
+    "model_type": "finetune",
+    "model_name": "phi-1.5",
+    "model_family": "phi-1.5",
+    "model_path": "models_finetune/pistol_sample1/phi-1.5",
+    "data_name": "pistol_sample1"
+  },
+  {
+    "model_type": "finetune",
+    "model_name": "Qwen2.5-0.5B-Instruct",
+    "model_family": "Qwen2.5-0.5B-Instruct",
+    "model_path": "models_finetune/pistol_sample1/Qwen2.5-0.5B-Instruct",
+    "data_name": "pistol_sample1"
+  },
+  {
+    "model_type": "finetune",
+    "model_name": "Qwen3.5-0.8B",
+    "model_family": "Qwen3.5-0.8B",
+    "model_path": "models_finetune/pistol_sample1/Qwen3.5-0.8B",
+    "data_name": "pistol_sample1"
+  },
+  {
+    "model_type": "finetune",
+    "model_name": "llama3.2-1b-instruct",
+    "model_family": "llama3.2-1b-instruct",
+    "model_path": "models_finetune/pistol_sample2/llama3.2-1b-instruct",
+    "data_name": "pistol_sample2"
+  },
+  {
+    "model_type": "finetune",
+    "model_name": "phi-1.5",
+    "model_family": "phi-1.5",
+    "model_path": "models_finetune/pistol_sample2/phi-1.5",
+    "data_name": "pistol_sample2"
+  },
+  {
+    "model_type": "finetune",
+    "model_name": "Qwen2.5-0.5B-Instruct",
+    "model_family": "Qwen2.5-0.5B-Instruct",
+    "model_path": "models_finetune/pistol_sample2/Qwen2.5-0.5B-Instruct",
+    "data_name": "pistol_sample2"
+  },
+  {
+    "model_type": "finetune",
+    "model_name": "Qwen3.5-0.8B",
+    "model_family": "Qwen3.5-0.8B",
+    "model_path": "models_finetune/pistol_sample2/Qwen3.5-0.8B",
+    "data_name": "pistol_sample2"
+  }
+]

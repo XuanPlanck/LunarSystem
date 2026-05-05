@@ -1,0 +1,93 @@
+// src/styles/variables.scss
+// 色彩方案
+:root {
+  // 主色调
+  --color-primary: #1677ff;
+  --color-primary-hover: #4096ff;
+  --color-primary-active: #0958d9;
+  
+  // LUNAR品牌色
+  --color-lunar-blue: #1890ff;
+  --color-lunar-cyan: #13c2c2;
+  --color-lunar-purple: #722ed1;
+  --color-lunar-green: #52c41a;
+  --color-lunar-orange: #fa8c16;
+  --color-lunar-red: #f5222d;
+  
+  // 中性色
+  --color-bg: #0f0f23;
+  --color-bg-card: #1a1a2e;
+  --color-bg-hover: #252547;
+  --color-border: #303050;
+  
+  // 文字色
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #d2d7ff;
+  --color-text-tertiary: #aeb8f3;
+  --color-text-disabled: #8791d2;
+  
+  // 功能色
+  --color-success: #52c41a;
+  --color-warning: #faad14;
+  --color-error: #ff4d4f;
+  --color-info: #1890ff;
+  
+  // 阴影
+  --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.3);
+  --shadow-hover: 0 8px 30px rgba(0, 0, 0, 0.4);
+  --shadow-modal: 0 12px 40px rgba(0, 0, 0, 0.5);
+  
+  // 字体
+  --font-family-base: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-family-code: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', monospace;
+  --font-family-heading: var(--font-family-base);
+  
+  // 字体大小
+  --font-size-xs: 12px;
+  --font-size-sm: 14px;
+  --font-size-base: 16px;
+  --font-size-lg: 18px;
+  --font-size-xl: 20px;
+  --font-size-2xl: 24px;
+  --font-size-3xl: 32px;
+  --font-size-4xl: 40px;
+  
+  // 字重
+  --font-weight-light: 300;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  
+  // 行高
+  --line-height-tight: 1.2;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.8;
+  
+  // 间距系统 (8px基准)
+  --space-0: 0;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  
+  // 圆角
+  --radius-sm: 4px;
+  --radius-base: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-2xl: 16px;
+  --radius-full: 9999px;
+  
+  // 布局
+  --sidebar-width: 250px;
+  --header-height: 64px;
+  --footer-height: 60px;
+}

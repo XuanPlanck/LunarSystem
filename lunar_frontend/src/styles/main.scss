@@ -1,0 +1,359 @@
+// src/styles/main.scss
+@import './vars.scss';
+
+// 重置样式
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  height: 100%;
+}
+
+body {
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-normal);
+  color: var(--color-text-primary);
+  background: var(--color-bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  min-height: 100%;
+}
+
+:root {
+  --el-bg-color: var(--color-bg);
+  --el-bg-color-page: var(--color-bg);
+  --el-bg-color-overlay: #181a30;
+  --el-fill-color-blank: #17192d;
+  --el-fill-color-light: #202543;
+  --el-fill-color-lighter: #252b4d;
+  --el-fill-color-dark: #121528;
+  --el-fill-color-darker: #0f1220;
+  --el-border-color: rgba(126, 150, 255, 0.22);
+  --el-border-color-light: rgba(126, 150, 255, 0.18);
+  --el-border-color-lighter: rgba(126, 150, 255, 0.14);
+  --el-border-color-extra-light: rgba(126, 150, 255, 0.1);
+  --el-text-color-primary: var(--color-text-primary);
+  --el-text-color-regular: var(--color-text-secondary);
+  --el-text-color-secondary: var(--color-text-tertiary);
+  --el-text-color-placeholder: #94a0de;
+  --el-text-color-disabled: var(--color-text-disabled);
+  --el-mask-color: rgba(6, 8, 18, 0.7);
+  --el-overlay-color-lighter: rgba(6, 8, 18, 0.7);
+  --el-disabled-bg-color: #14182c;
+  --el-disabled-border-color: rgba(126, 150, 255, 0.14);
+  --el-disabled-text-color: var(--color-text-disabled);
+}
+
+#app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.el-form-item__label,
+.el-radio__label,
+.el-checkbox__label,
+.el-descriptions__label,
+.el-empty__description,
+.el-text,
+.el-alert__description,
+.el-table .cell,
+.el-pagination__total,
+.el-pagination__jump,
+.el-select-dropdown__item,
+.el-table__empty-text {
+  color: var(--color-text-secondary);
+}
+
+.el-form-item__error,
+.el-form-item__description,
+.el-descriptions__content,
+.el-empty__description p,
+.el-alert__title.is-light,
+.el-alert__description,
+.el-textarea__count {
+  color: var(--color-text-tertiary);
+}
+
+.el-card,
+.el-table,
+.el-table__inner-wrapper,
+.el-descriptions,
+.el-descriptions__body,
+.el-dialog,
+.el-drawer,
+.el-popover,
+.el-select-dropdown,
+.el-autocomplete-suggestion,
+.el-picker-panel,
+.el-dropdown-menu,
+.el-cascader__dropdown,
+.el-menu {
+  background: var(--color-bg-card);
+  color: var(--color-text-primary);
+  border-color: rgba(126, 150, 255, 0.14);
+}
+
+.el-input__wrapper,
+.el-textarea__inner,
+.el-select__wrapper,
+.el-input-number,
+.el-input-number .el-input__wrapper,
+.el-date-editor.el-input__wrapper,
+.el-date-editor .el-input__wrapper,
+.el-mentions,
+.el-mentions__inner,
+.el-cascader .el-input__wrapper {
+  background: #17192d !important;
+  box-shadow: 0 0 0 1px rgba(126, 150, 255, 0.18) inset !important;
+  color: var(--color-text-primary) !important;
+}
+
+.el-input__inner,
+.el-textarea__inner,
+.el-select__selected-item,
+.el-select__placeholder,
+.el-input-number__decrease,
+.el-input-number__increase,
+.el-date-editor .el-range-input,
+.el-date-editor .el-range-separator,
+.el-mentions__inner,
+.el-radio-button__inner,
+.el-checkbox-button__inner {
+  color: var(--color-text-primary) !important;
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+textarea:-webkit-autofill,
+textarea:-webkit-autofill:hover,
+textarea:-webkit-autofill:focus,
+select:-webkit-autofill,
+select:-webkit-autofill:hover,
+select:-webkit-autofill:focus {
+  -webkit-text-fill-color: var(--color-text-primary) !important;
+  caret-color: var(--color-text-primary);
+  box-shadow: 0 0 0 1000px #17192d inset !important;
+  -webkit-box-shadow: 0 0 0 1000px #17192d inset !important;
+  transition: background-color 999999s ease-out 0s;
+}
+
+.el-input__wrapper:has(input:-webkit-autofill),
+.el-input__wrapper:has(textarea:-webkit-autofill),
+.el-select__wrapper:has(input:-webkit-autofill) {
+  background: #17192d !important;
+  box-shadow: 0 0 0 1px rgba(126, 150, 255, 0.18) inset !important;
+}
+
+.el-input__wrapper:hover,
+.el-textarea__inner:hover,
+.el-select__wrapper:hover,
+.el-input-number:hover {
+  box-shadow: 0 0 0 1px rgba(98, 204, 197, 0.32) inset !important;
+}
+
+.el-input.is-focus .el-input__wrapper,
+.el-textarea .el-textarea__inner:focus,
+.el-select__wrapper.is-focused,
+.el-input-number.is-controls-right .el-input__wrapper,
+.el-input-number.is-focus,
+.el-date-editor.is-active,
+.el-date-editor.is-active .el-input__wrapper {
+  box-shadow: 0 0 0 1px rgba(19, 194, 194, 0.72) inset !important;
+}
+
+.el-select-dropdown__item.hover,
+.el-select-dropdown__item:hover,
+.el-autocomplete-suggestion li:hover,
+.el-cascader-node:hover,
+.el-dropdown-menu__item:hover {
+  background: rgba(24, 144, 255, 0.14);
+  color: var(--color-text-primary);
+}
+
+.el-select-dropdown__item.selected,
+.el-dropdown-menu__item:not(.is-disabled):focus {
+  color: #8fe7df;
+}
+
+.el-table,
+.el-table tr,
+.el-table th.el-table__cell,
+.el-table td.el-table__cell,
+.el-table__expanded-cell {
+  background: transparent;
+}
+
+.el-table th.el-table__cell,
+.el-table td.el-table__cell,
+.el-descriptions__cell,
+.el-descriptions__label,
+.el-descriptions__content {
+  border-color: rgba(126, 150, 255, 0.1) !important;
+}
+
+.el-tabs__item,
+.el-step__title,
+.el-step__description,
+.el-collapse-item__header,
+.el-collapse-item__content,
+.el-statistic__label,
+.el-statistic__content,
+.el-tag,
+.el-button.is-link {
+  color: var(--color-text-secondary);
+}
+
+.el-button.is-link:hover,
+.el-tabs__item.is-active,
+.el-tabs__item:hover {
+  color: #8fe7df;
+}
+
+// 滚动条样式
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-bg-card);
+  border-radius: var(--radius-sm);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: var(--radius-sm);
+  transition: background 0.2s ease;
+  
+  &:hover {
+    background: var(--color-primary);
+  }
+}
+
+// 选择文本样式
+::selection {
+  background: var(--color-primary);
+  color: white;
+}
+
+// 链接样式
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+  transition: color 0.2s ease;
+  
+  &:hover {
+    color: var(--color-primary-hover);
+    text-decoration: underline;
+  }
+}
+
+// 代码样式
+code {
+  font-family: var(--font-family-code);
+  font-size: var(--font-size-sm);
+  background: var(--color-bg-card);
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-sm);
+  color: var(--color-lunar-cyan);
+}
+
+pre {
+  font-family: var(--font-family-code);
+  background: var(--color-bg-card);
+  padding: var(--space-4);
+  border-radius: var(--radius-base);
+  overflow-x: auto;
+  border: 1px solid var(--color-border);
+  line-height: var(--line-height-normal);
+  
+  code {
+    background: transparent;
+    padding: 0;
+    border-radius: 0;
+  }
+}
+
+// 工具类
+.text-gradient {
+  background: linear-gradient(90deg, var(--color-lunar-blue), var(--color-lunar-cyan));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.card-hover {
+  transition: all 0.3s ease;
+  
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-hover);
+  }
+}
+
+.glass-effect {
+  background: rgba(26, 26, 46, 0.8);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+// 动画
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideIn {
+  from { transform: translateX(-20px); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+@keyframes rotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.5s ease forwards;
+}
+
+.animate-slide-in {
+  animation: slideIn 0.5s ease forwards;
+}
+
+.animate-pulse {
+  animation: pulse 2s infinite;
+}
+
+.animate-rotate {
+  animation: rotate 10s linear infinite;
+}
+
+// 布局类
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--space-6);
+}
+
+// 响应式
+@media (max-width: 768px) {
+  .container {
+    padding: 0 var(--space-4);
+  }
+}
