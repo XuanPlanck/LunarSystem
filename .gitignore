@@ -1,0 +1,52 @@
+# backend
+lunar_backend/.venv/
+lunar_backend/.env
+lunar_backend/.env.*
+!lunar_backend/.env.example
+lunar_backend/.pytest_cache/
+lunar_backend/.mypy_cache/
+lunar_backend/**/__pycache__/
+lunar_backend/**/*.py[cod]
+lunar_backend/logs/*
+!lunar_backend/logs/.gitkeep
+lunar_backend/models_finetune/*
+!lunar_backend/models_finetune/.gitkeep
+lunar_backend/models_lunar/*
+!lunar_backend/models_lunar/.gitkeep
+
+# frontend
+lunar_frontend/node_modules/
+lunar_frontend/dist/
+lunar_frontend/.env
+lunar_frontend/.env.*
+!lunar_frontend/.env.example
+
+# editor / os
+.vscode/
+.DS_Store
+# backend
+lunar_backend/.venv/
+lunar_backend/.env
+lunar_backend/.env.*
+!lunar_backend/.env.example
+lunar_backend/.pytest_cache/
+lunar_backend/.mypy_cache/
+lunar_backend/**/__pycache__/
+lunar_backend/**/*.py[cod]
+lunar_backend/logs/*
+!lunar_backend/logs/.gitkeep
+lunar_backend/models_finetune/*
+!lunar_backend/models_finetune/.gitkeep
+lunar_backend/models_lunar/*
+!lunar_backend/models_lunar/.gitkeep
+
+# frontend
+lunar_frontend/node_modules/
+lunar_frontend/dist/
+lunar_frontend/.env
+lunar_frontend/.env.*
+!lunar_frontend/.env.example
+
+# editor / os
+.vscode/
+.DS_Store
